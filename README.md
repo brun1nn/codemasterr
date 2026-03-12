@@ -43,3 +43,7 @@
 #### Falarei de ***modo claro e escuro*** agora, nesta parte foi adicionada ao código uma `function toggleMode` que serve para adicionar uma função diretamente conectada à troca entre o Modo Claro e Escuro. Juntamente disso, `localStorage` foi um complelementar ajudando a salvar a opção Light ou Dark no armazenamento local do navegador do computador acessador.
 
 #### Sobre a ***animação do título*** foi adicionado outra `function` junto de alguns `if's` para possibilitar uma animação de fade-in e fade-out além de ter sua cor mudada, principalmente sendo permitido por `index < text.legth` e `isTyping = true/false` que identifica quando a ação de surgir acaba para começar a outra ação, que é de apagar.
+
+#### Outro detalhe é a ***animação da seção home*** que possui o `section.style.transition` junto de `opacity 1s` e `transform 1s`. Além disso as outras ***seções*** não ficam por fora, também possuindo `scale`, `rotateY`, `translateY` e etc.
+
+#### Um plus adicional, foi o ***botão de voltar ao topo*** localizado no canto inferior direito que fica disponível logo após alcançar o fim da página, sendo caracterizado por `window.scrollTo - *top*`.
