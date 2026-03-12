@@ -49,3 +49,5 @@
 #### Um plus adicional, foi o ***botão de voltar ao topo*** localizado no canto inferior direito que fica disponível logo após alcançar o fim da página, sendo caracterizado por `window.scrollTo - *top*`.
 
 #### O ***carrossel de projetos*** foi marcado por `functions` para realizar quase todo tipo de atividade desejada, ir para o próximo, voltar para o último e etc.
+
+#### O ***formulário de contato*** é definido por alguns códigos como `EventListener` para o envio do forms, `fetch` para enviar dados por API e um `alert` caso o usuário tenha feito algo 'indesejado'
