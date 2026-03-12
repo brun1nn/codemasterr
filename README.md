@@ -51,3 +51,7 @@
 #### O ***carrossel de projetos*** foi marcado por `functions` para realizar quase todo tipo de atividade desejada, ir para o próximo, voltar para o último e etc.
 
 #### O ***formulário de contato*** é definido por alguns códigos como `EventListener` para o envio do forms, `fetch` para enviar dados por API e um `alert` caso o usuário tenha feito algo 'indesejado'
+
+#### O último mas não menos importante é a ***animação da seção "sobre mim"***, também com uma animação fade-in, esta seção é reconstituída por uma `function` para redirecioná-la ao centro da tela e um `if` para caso a seção esteja dentro da tela ela de exibição ela ficaria vísivel.
+
+#### **Estas foram as mudanças feitas por cima da lista de tarefas requisitadas.**
