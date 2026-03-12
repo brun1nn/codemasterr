@@ -47,3 +47,5 @@
 #### Outro detalhe é a ***animação da seção home*** que possui o `section.style.transition` junto de `opacity 1s` e `transform 1s`. Além disso as outras ***seções*** não ficam por fora, também possuindo `scale`, `rotateY`, `translateY` e etc.
 
 #### Um plus adicional, foi o ***botão de voltar ao topo*** localizado no canto inferior direito que fica disponível logo após alcançar o fim da página, sendo caracterizado por `window.scrollTo - *top*`.
+
+#### O ***carrossel de projetos*** foi marcado por `functions` para realizar quase todo tipo de atividade desejada, ir para o próximo, voltar para o último e etc.
