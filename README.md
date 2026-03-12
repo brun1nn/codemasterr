@@ -41,3 +41,5 @@
 #### Já na ***navegação ativa*** foi colocado um `function activeLink` para adicionar o status de 'ativo' ao link clicado e podemos ver como isso se comporta juntamente com `.navlist a` no CSS que modifica o estilo dos links 'ativos'.
 
 #### Falarei de ***modo claro e escuro*** agora, nesta parte foi adicionada ao código uma `function toggleMode` que serve para adicionar uma função diretamente conectada à troca entre o Modo Claro e Escuro. Juntamente disso, `localStorage` foi um complelementar ajudando a salvar a opção Light ou Dark no armazenamento local do navegador do computador acessador.
+
+#### Sobre a ***animação do título*** foi adicionado outra `function` junto de alguns `if's` para possibilitar uma animação de fade-in e fade-out além de ter sua cor mudada, principalmente sendo permitido por `index < text.legth` e `isTyping = true/false` que identifica quando a ação de surgir acaba para começar a outra ação, que é de apagar.
